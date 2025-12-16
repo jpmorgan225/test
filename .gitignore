@@ -1,0 +1,10 @@
+```gitignore
+node_modules
+.env
+.env.local
+.env.production
+
+npm-debug.log
+yarn.lock
+
+.DS_Store
